@@ -209,3 +209,6 @@ __marimo__/
 # Config files and secrets
 config.yaml
 .env
+
+# Claude Code
+.claude
