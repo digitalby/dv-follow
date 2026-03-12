@@ -1,0 +1,21 @@
+cases:
+  - label: "My case"
+    confirmation_number: "2026XXXXXXXXXX"
+    last_name: "DOE"
+    year_of_birth: 1990
+
+notifiers:
+  - type: console
+  # - type: email
+  #   smtp_host: smtp.gmail.com
+  #   smtp_port: 587
+  #   username: you@gmail.com
+  #   password: app-password-here
+  #   to: you@gmail.com
+  # - type: telegram
+  #   bot_token: "123456:ABC..."
+  #   chat_id: "12345678"
+  # - type: desktop
+
+storage_path: ~/.dv-follow/history.db
+screenshots_dir: ~/.dv-follow/screenshots
